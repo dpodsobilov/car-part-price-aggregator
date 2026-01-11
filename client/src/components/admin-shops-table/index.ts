@@ -1,0 +1,1 @@
+export { AdminShopsTable } from './AdminShopsTable';
